@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electronic Music: A Short History</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    /* Additional custom styles for layout and polish */
+    .card-btn {
+      display: inline-block;
+      margin: 1em;
+      padding: 0.5em 1.2em;
+      background: #007AFF;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 1em;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .card-btn:hover {
+      background: #005bb5;
+    }
+    #quiz button {
+      margin: 0.5em 0;
+      width: 100%;
+      border-radius: 6px;
+    }
+    #nav ul li:last-child a {
+      color: #FF9500;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav id="nav" aria-label="Primary navigation">
+      <h1><a href="#home">Electronic Music</a></h1>
+      <ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#info">Info</a></li>
+  <li><a href="#feature">Feature</a></li>
+  <li><a href="#split">Spotlight</a></li>
+  <li><a href="#quiz">Quiz</a></li>
+      </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" style="background:url('images/scott-1.jpg') center/cover no-repeat; min-height:100vh; display:flex; align-items:center; justify-content:center;">
+      <div style="background:rgba(0,0,0,0.6); padding:3em 2em; border-radius:12px; text-align:center; color:#fff;" data-aos="fade-up">
+        <h2 style="font-size:3em; margin:0 0 0.5em 0;">A Short History of Electronic Music</h2>
+        <p style="font-size:1.3em;">Explore the pioneers and innovations that shaped the sound of the future.</p>
+      </div>
+    </section>
+
+    <!-- Info Section: Cards -->
+    <section id="info" style="background:#26323f;">
+      <h2 data-aos="fade-right" style="color:#fff; text-align:center;">Electronic Music Pioneers</h2>
+      <ul style="display:flex; justify-content:center; flex-wrap:wrap; padding:0; list-style:none;">
+        <li class="card" data-aos="zoom-in">
+          <img src="images/moog-0.jpg" alt="Portrait of Bob Moog, electronic music pioneer">
+          <h3>Bob Moog</h3>
+          <p>The innovator behind the Moog synthesizer, which revolutionized music production.</p>
+          <a href="https://moogmusic.com/" target="_blank" rel="noopener" class="card-btn">Learn More</a>
+        </li>
+        <li class="card" data-aos="zoom-in" data-aos-delay="100">
+          <img src="images/moog-1.jpg" alt="Moog 100 series synthesizer">
+          <h3>Moog 100 Series</h3>
+          <p>Started the synthesis revolution and became a staple in studios worldwide.</p>
+          <a href="https://en.wikipedia.org/wiki/Moog_synthesizer" target="_blank" rel="noopener" class="card-btn">See Details</a>
+        </li>
+        <li class="card" data-aos="zoom-in" data-aos-delay="200">
+          <img src="images/moog-2.jpg" alt="Artists using Moog synthesizers">
+          <h3>The Artists</h3>
+          <p>Used by countless artists to create new genres and iconic sounds.</p>
+          <a href="https://www.moogmusic.com/legacy-artists" target="_blank" rel="noopener" class="card-btn">Famous Users</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Full Width Image and Text -->
+    <section id="feature" style="background:url('images/carlos-0.jpg') center/cover no-repeat; min-height:100vh; display:flex; align-items:center; justify-content:center;">
+      <div style="background:rgba(255,255,255,0.7); padding:2em; max-width:500px; border-radius:12px;" data-aos="slide-right">
+        <h2 style="font-size:2.5em; text-align:center;">Wendy Carlos</h2>
+        <p><strong>Genres:</strong> Electronic, classical, ambient, jazz, synthpop</p>
+        <p><strong>Known for:</strong> Switched-On Bach, A Clockwork Orange soundtrack, and pioneering synthesizer music.</p>
+        <a href="https://wendycarlos.com" target="_blank" rel="noopener" class="card-btn">Official Site</a>
+      </div>
+    </section>
+
+    <!-- Split Content and Image -->
+    <section id="split" style="background:#461c3b; color:#fff; display:flex; align-items:center; min-height:100vh; background-image:url('images/sound-texture.jpg'); background-size:cover;">
+      <div style="display:flex; justify-content:center; width:75%; margin:auto; flex-wrap:wrap;">
+        <div style="flex:3; margin:0 2em 0 0; min-width:250px;" data-aos="fade-right">
+          <h2>Suzanne Ciani</h2>
+          <p>Suzanne Ciani is an American musician, sound designer, and composer who found early success in the 1970s with her innovative electronic music and sound effects for films and commercials. She is known as the "Diva of the Diode" and has been nominated for a Grammy Award five times.</p>
+        </div>
+        <div style="flex:2; min-width:200px;" data-aos="fade-left">
+          <img src="images/ciani-2.jpg" alt="Suzanne Ciani performing with synthesizer" style="width:100%; border-radius:8px; box-shadow:0 0 22px rgba(0,0,0,0.44);">
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Section (JS Interactivity) -->
+    <section id="quiz" style="background:#222;color:#fff;padding:2em 0;display:flex;flex-direction:column;align-items:center;">
+      <h2>Electronic Music Quiz</h2>
+      <div id="quiz-container" style="background:rgba(255,255,255,0.1);padding:2em;border-radius:12px;max-width:400px;width:100%;">
+        <div id="quiz-question">Who invented the Moog synthesizer?</div>
+        <div id="quiz-options">
+          <button onclick="checkAnswer('A')">A. Raymond Scott</button><br>
+          <button onclick="checkAnswer('B')">B. Robert Moog</button><br>
+          <button onclick="checkAnswer('C')">C. Wendy Carlos</button>
+        </div>
+        <div id="quiz-feedback" style="margin-top:1em;font-weight:bold;"></div>
+      </div>
+    </section>
+
+    <!-- Contact Form removed as requested -->
+  </main>
+
+  <!-- Animate On Scroll JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    // Simple quiz logic
+    function checkAnswer(ans) {
+      const feedback = document.getElementById('quiz-feedback');
+      if (ans === 'B') {
+        feedback.textContent = 'Correct! Robert Moog invented the Moog synthesizer.';
+        feedback.style.color = 'limegreen';
+      } else {
+        feedback.textContent = 'Incorrect. Try again!';
+        feedback.style.color = 'tomato';
+      }
+    }
+  </script>
+</body>
+</html>
